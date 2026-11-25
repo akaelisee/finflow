@@ -9,8 +9,8 @@ export function TransactionsPage() {
       {/* En-tête */}
       <div className="flex justify-between relative z-0">
         <div>
-        <p className="text-2xl font-semibold">Catégories</p>
-        <span>Organisez vos dépenses avec des catégories personnalisées</span>
+        <p className="text-2xl font-semibold">Transactions</p>
+        <span>Organisez vos dépenses avec des Transactions personnalisées</span>
         </div>
 
 
@@ -19,7 +19,7 @@ export function TransactionsPage() {
             icon={<IconPlus size={16} />}
             className="flex flex-row gap-1 bg-blue-500 items-center cursor-pointer text-white rounded-md p-2"
         >
-        Nouvelle catégorie
+        Nouvelle Transactions
         </Button>
         </div>
 
